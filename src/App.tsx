@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Key, Shield, ShieldAlert, Cpu, Lock, Unlock, Activity, Check, Network, AlertTriangle } from 'lucide-react';
 import { gcd, modInverse, modPow, generateSmallPrimes, naiveFactorize } from './crypto/rsa';
@@ -11,7 +11,7 @@ const AnimatedNumber = ({ value }: { value: number | string }) => {
       key={value}
       initial={{ opacity: 0, y: -20, filter: 'blur(4px)' }}
       animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-      transition={{ type: "spring", stiffness: 300, damping: 20 }}
+      transition={{ type: "spring" as any, stiffness: 300, damping: 20 }}
       className="inline-block"
     >
       {value}
@@ -74,7 +74,7 @@ const App = () => {
 
   const cardVars = {
     hidden: { opacity: 0, y: 30 },
-    show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 100, damping: 15 } }
+    show: { opacity: 1, y: 0, transition: { type: "spring" as any, stiffness: 100, damping: 15 } }
   };
 
   return (

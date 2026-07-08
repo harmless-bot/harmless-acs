@@ -1,13 +1,42 @@
-# Asymmetric Cryptography Simulator
+# Asymmetric Cryptography Simulation (ACS)
 
-An educational and visually engaging sandbox for RSA asymmetric cryptography.
-Developed by **Divyanshu Rai**.
+Interactive educational visualizer demonstrating RSA public-key cryptographic primitives and modular exponentiation.
 
-## Overview
-This project simulates RSA key generation, prime selection, modular exponentiation for encryption/decryption, and visually demonstrates the naive factorization attack against weak keys.
+## Features
 
-## Developer
-*   **Divyanshu Rai**
+- Key generation inspection (prime selection, totient calculation)
+- Step-by-step trace of modular exponentiation
+- Plaintext encryption and decryption sandbox
 
 ## Tech Stack
-*   React, Vite, TypeScript, Tailwind CSS, Framer Motion
+
+- TypeScript
+- React
+- Vite
+
+## Project Structure
+
+- `src/crypto/rsa.ts` - Mathematical RSA implementation
+- `src/App.tsx` - Interactive simulation user interface
+
+## Installation
+
+```bash
+git clone https://github.com/harmless-bot/harmless-acs.git
+cd harmless-acs
+npm install
+npm run dev
+```
+
+## Scripts
+
+- `npm run dev` - Launch development server
+- `npm run build` - Generate production build
+
+## Contributing
+
+Maintain strict TypeScript types for big integer operations.
+
+## License
+
+MIT License.
